@@ -1,6 +1,6 @@
 # Roadmap
 
-Engineering roadmap for the UCSC Travel Functionality plugin, as of 2026-10-26 (v0.1.0 released).
+Engineering roadmap for the UCSC Travel Functionality plugin. `package.json` holds the current version.
 
 This is a technical roadmap, not a product plan. The items come from testing the plugin in WordPress Playground and from comparing it with the `ucsc-giving-functionality` plugin. The order shows dependency and risk, not committed dates. The site owners decide what the plugin does next.
 
