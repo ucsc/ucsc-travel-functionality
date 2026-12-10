@@ -1,6 +1,4 @@
-# CLAUDE.md
-
-This file gives Claude Code (claude.ai/code) guidance for the code in this repository.
+# AGENTS.md
 
 ## Roadmap
 
@@ -28,7 +26,7 @@ npm run release       # Bump the version, update CHANGELOG.md, commit and tag
 
 ## Repository shape
 
-This is a standalone plugin repository, not a site tree. The bootstrap is `plugin.php` at the repository root. The repository has no `wp-content/` folder, so tools that look for `wp-content/plugins/*` find no plugin here. The `detect_plugins.mjs` skill script also finds no plugin. Its header regex does not match a line that starts with ` * `.
+This is a standalone plugin repository, not a site tree. The bootstrap is `plugin.php` at the repository root. The repository has no `wp-content/` folder, so tools that look for `wp-content/plugins/*` find no plugin here. The `detect_plugins.mjs` skill script also finds no plugin. Its header regex does not match a line that starts with `*`.
 
 The code is procedural. `plugin.php` defines `UCSCTRAVEL_PLUGIN_DIR` and `UCSCTRAVEL_PLUGIN_BASE` and includes the files in `lib/functions/`. Each included file registers its hooks at file scope with `add_filter()` or `add_action()`. The repository has no classes, namespaces, autoloader, or build step. Composer and npm are for development only, and `vendor/` and `node_modules/` never ship.
 
